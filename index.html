@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alcalina Maringá | Jarra Alcaline Max, Linha e-Energy e Linha Nipponflex</title>
+  <meta name="description" content="Jarra Reparadora Alcaline Max (3L) Classe A no INMETRO, Linha Completa e-Energy 2026 e Sistemas Científicos de Dormir Nipponflex em Maringá e região." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-dark: #061b31;
+      --navy: #0a2a4a;
+      --cyan: #00a8e8;
+      --cyan-dark: #0284c7;
+      --gold: #d97706;
+      --text: #0f172a;
+      --muted: #475569;
+      --green: #16a34a;
+      --green-hover: #15803d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background-color: #f8fafc;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; }
+
+    /* Header */
+    header {
+      background: rgba(6, 27, 49, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.4px;
+    }
+    .brand span { color: var(--cyan); }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: #cbd5e1; transition: color 0.2s; }
+    .nav-links a:hover { color: #ffffff; }
+    .btn-header {
+      background: var(--green);
+      color: #ffffff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .btn-header:hover { background: var(--green-hover); }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top right, #0f4c81 0%, var(--navy-dark) 72%);
+      color: #ffffff;
+      padding: 64px 20px 60px;
+    }
+    .hero-grid {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 168, 232, 0.18);
+      border: 1px solid rgba(0, 168, 232, 0.45);
+      color: #7dd3fc;
+      padding: 6px 15px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: 2.45rem;
+      line-height: 1.16;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: var(--cyan); }
+    .hero p {
+      font-size: 1.04rem;
+      color: #cbd5e1;
+      margin-bottom: 28px;
+    }
+    .hero-img-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+    .hero-img-card img {
+      width: 100%;
+      max-height: 390px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green);
+      color: #ffffff;
+      font-size: 1.02rem;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 12px;
+      box-shadow: 0 10px 28px rgba(22, 163, 74, 0.35);
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn-whatsapp:hover {
+      background: var(--green-hover);
+      transform: translateY(-2px);
+    }
+    .hero-sub {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+    }
+
+    /* Faixa de Confiança */
+    .trust-bar {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 18px 20px;
+    }
+    .trust-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      text-align: center;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Seções */
+    section { padding: 62px 20px; }
+    .container { max-width: 1160px; margin: 0 auto; }
+    .section-title {
+      text-align: center;
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--navy-dark);
+    }
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto 40px;
+      font-size: 0.98rem;
+    }
+
+    /* Grid Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(6, 27, 49, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(6, 27, 49, 0.09);
+    }
+    .card-img-wrap {
+      width: 100%;
+      height: 205px;
+      background: #eef2f6;
+      overflow: hidden;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body {
+      padding: 20px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--cyan-dark);
+      background: #e0f2fe;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+    .card-tag.gold {
+      color: #92400e;
+      background: #fef3c7;
+    }
+    .card h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--navy-dark);
+    }
+    .card p {
+      font-size: 0.89rem;
+      color: var(--muted);
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--green);
+    }
+    .card-link:hover { text-decoration: underline; }
+
+    /* Camadas do Refil */
+    .layers-box {
+      margin-top: 30px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 24px 22px;
+    }
+    .layers-box h3 {
+      font-size: 1.1rem;
+      color: var(--navy-dark);
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .layers-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .layer-pill {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--navy);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    /* Preço Destaque */
+    .price-box {
+      background: #ffffff;
+      border: 2px solid var(--cyan);
+      border-radius: 22px;
+      padding: 38px 28px;
+      max-width: 820px;
+      margin: 0 auto;
+      box-shadow: 0 14px 34px rgba(0, 168, 232, 0.1);
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .price-box img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+      object-fit: cover;
+    }
+    .price-tag {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--cyan-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      margin-bottom: 6px;
+    }
+    .price-old {
+      font-size: 0.98rem;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+    .price-main {
+      font-size: 2.55rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      line-height: 1.1;
+    }
+    .price-main small {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--green);
+    }
+    .price-note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 10px 0 18px;
+    }
+    .specs-list {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+    .specs-list li {
+      padding: 6px 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+      color: #334155;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .specs-list li span { color: var(--green); font-weight: 700; }
+
+    /* Categoria Header */
+    .cat-header {
+      margin: 44px 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cat-header h3 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .cat-header span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Certificações */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .cert-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+    }
+    .cert-card strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--navy-dark);
+      margin-bottom: 6px;
+    }
+    .cert-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .faq-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      margin-bottom: 6px;
+    }
+    .faq-item p {
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #94a3b8;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    footer strong { color: #f8fafc; }
+    .disclaimer {
+      max-width: 780px;
+      margin: 14px auto 0;
+      font-size: 0.78rem;
+      color: #64748b;
+      line-height: 1.55;
+    }
+
+    /* Botão Flutuante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--green);
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.45);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .whatsapp-float:hover {
+      background: var(--green-hover);
+      transform: scale(1.04);
+    }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero h1 { font-size: 1.9rem; }
+      .price-box { grid-template-columns: 1fr; text-align: center; }
+      .specs-list { text-align: left; }
+      .btn-whatsapp { width: 100%; justify-content: center; }
+      .whatsapp-float span { display: none; }
+      .whatsapp-float { padding: 14px 16px; border-radius: 50%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">Alcalina <span>Maringá</span></div>
+      <nav class="nav-links">
+        <a href="#jarra">Jarra Alcaline Max</a>
+        <a href="#valor">Valor</a>
+        <a href="#e-energy">Linha e-Energy</a>
+        <a href="#nipponflex">Linha Nipponflex</a>
+        <a href="#certificacoes">Certificações</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn-header" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20da%20Alcalina%20Maring%C3%A1%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20e-Energy%20e%20Nipponflex." target="_blank">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="badge">✓ Registro INMETRO nº 000594/2024 • Linhas e-Energy & Nipponflex</div>
+        <h1>Jarra <span>Alcaline Max</span> Original em Maringá e Região</h1>
+        <p>
+          Reservatório de 3 litros com refil de 5 camadas, 10 esferas ÍON BALLS® e super ímã de neodímio (3.400 Gauss). Água leve, mineralizada, magnetizada, com pH elevado e redução de cloro livre todos os dias.
+        </p>
+        <a class="btn-whatsapp" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Vi%20seu%20an%C3%BAncio%20no%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20Jarra%20Alcaline%20Max." target="_blank">
+          💬 Tirar Dúvidas no WhatsApp
+        </a>
+        <div class="hero-sub">Consultoria independente com portfólio completo das linhas e-Energy e Nipponflex para Maringá e raio de 100 km.</div>
+      </div>
+      <div class="hero-img-card">
+        <img src="img/jarra-alcaline-max.jpg" alt="Jarra Reparadora de Água Alcaline Max 3 Litros" />
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-grid">
+      <div>✓ Retenção de Partículas Classe A</div>
+      <div>✓ Eficiência Bacteriológica</div>
+      <div>✓ Redução de Cloro Livre</div>
+      <div>✓ 10 Esferas ÍON BALLS® + 3.400 Gauss</div>
+    </div>
+  </div>
+
+  <!-- Destaque Jarra -->
+  <section id="jarra">
+    <div class="container">
+      <h2 class="section-title">Tecnologia da Jarra Alcaline Max (3L)</h2>
+      <p class="section-subtitle">Projetada para oferecer água purificada, magnesiana e com pH elevado sem depender de tomada ou encanamento.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Certificação INMETRO</span>
+              <h3>Eficiência Classe A Comprovada</h3>
+              <p>Refil registrado no INMETRO (nº 000594/2024) com retenção de partículas Classe A, redução de cloro livre e eficiência bacteriológica.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Tecnologia Exclusiva</span>
+              <h3>ÍON BALLS® + Neodímio 3.400 Gauss</h3>
+              <p>Contém 1 disco com 10 esferas minerais ÍON BALLS® e 1 super ímã de neodímio de 3.400 Gauss para água magnetizada, ionizada e 6x mais hidratante.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Alto Rendimento</span>
+              <h3>1.000 Litros ou 9 Meses por Refil</h3>
+              <p>Reservatório de 3 litros ideal para geladeira ou bancada, com dispositivo para ativação/retrolavagem e material livre de BPA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="layers-box">
+        <h3>As 5 Camadas de Filtragem do Refil Alcaline Max</h3>
+        <div class="layers-pills">
+          <div class="layer-pill">1. Minerais</div>
+          <div class="layer-pill">2. Carvão Ativado + Nanopartículas de Prata Coloidal</div>
+          <div class="layer-pill">3. Esferas Alcaline</div>
+          <div class="layer-pill">4. Carvão Ativado</div>
+          <div class="layer-pill">5. Quartzo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valor -->
+  <section id="valor" style="background: #eef6fc;">
+    <div class="container">
+      <div class="price-box">
+        <img src="img/jarra-alcaline-max.jpg" alt="Jarra Alcaline Max 3L" />
+        <div>
+          <div class="price-tag">Jarra Alcaline Max (3L) • Tabela 2026</div>
+          <div class="price-old">De R$ 1.890,00 (ou até 12x no cartão)</div>
+          <div class="price-main">R$ 1.711 <small>no PIX</small></div>
+          <p class="price-note">Consulte condições de entrega para Maringá e cidades vizinhas diretamente pelo WhatsApp.</p>
+          <ul class="specs-list">
+            <li><span>✓</span> <strong>Capacidade:</strong> 3 litros (refil para 1.000L ou 9 meses)</li>
+            <li><span>✓</span> <strong>Certificação:</strong> INMETRO nº 000594/2024 (Classe A)</li>
+            <li><span>✓</span> <strong>Componentes:</strong> Disco com 10 esferas ÍON BALLS® + ímã 3.400 Gauss</li>
+            <li><span>✓</span> <strong>Benefícios:</strong> Água mineralizada, magnesiana, ionizada e antioxidante</li>
+          </ul>
+          <a class="btn-whatsapp" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Gostaria%20de%20confirmar%20disponibilidade%20e%20entrega%20da%20Jarra%20Alcaline%20Max%20em%20Maring%C3%A1." target="_blank">
+            💬 Consultar Entrega e Disponibilidade
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINHA E-ENERGY -->
+  <section id="e-energy">
+    <div class="container">
+      <h2 class="section-title">Linha Completa e-Energy 2026</h2>
+      <p class="section-subtitle">Purificadores, chuveiros filtrantes, kits bem-estar, braceletes, palmilhas, vestuário esportivo e acessórios. Clique em qualquer produto para consultar valores e disponibilidade no WhatsApp.</p>
+
+      <!-- Água e Banho -->
+      <div class="cat-header">
+        <h3>💧 Purificação de Água, Chuveiros & Agronegócio</h3>
+        <span>Tecnologia Alcaline Max, Íon Balls® e Vitamina C</span>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/purificador-12l.jpg" alt="Purificador Alcaline Max 12L" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">12 Litros (A.R.A.)</span>
+              <h3>Purificador Alcaline Max 12L</h3>
+              <p>Substitui o galão (5L superior + 7L filtrada). 2 refis de 5 camadas (2.000L ou 9 meses), 20 esferas Íon Balls e 2 super ímãs de 3.400 Gauss.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20e%20detalhes%20do%20Purificador%20Alcaline%20Max%2012L." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/purificador-10l.jpg" alt="Purificador Alcaline Max 10 Litros" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">10 Litros • Compacto</span>
+              <h3>Purificador Alcaline Max 10L</h3>
+              <p>Ideal para ambientes compactos. Classe A no INMETRO, refil de 5 camadas (1.000L ou 9 meses), 10 Íon Balls e super ímã de 3.400 Gauss.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Purificador%20Alcaline%20Max%2010%20Litros." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/base-gelada.jpg" alt="Base Gelada e Base Alcaline Max" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Bases & Acessórios</span>
+              <h3>Base Gelada & Base Alcaline Max</h3>
+              <p>Base Gelada com compressor silencioso (110V ou 220V) e Base tradicional nas cores Branco e Preto para acoplar o reservatório.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20a%20Base%20Gelada%20e%20a%20Base%20Alcaline%20Max." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/filtro-4-estagios.jpg" alt="Filtro e-Energy 4 Estágios" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Pré-Filtragem • 10.000L</span>
+              <h3>Filtro e-Energy 4 Estágios</h3>
+              <p>Etapas PP, UDF, CTO e T33 com capacidade para 10.000 litros ou 12 meses. Acompanha kit hidráulico para Purificador ou bebedouros.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Filtro%20e-Energy%204%20Estágios." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/squeeze-alcaline-max.jpg" alt="Squeeze Alcaline Max 550ml" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">550ml • Trytan</span>
+              <h3>Squeeze Alcaline Max</h3>
+              <p>Personalize sua água com até 3 tecnologias (ORP, Esferas H2, Alcaline pH+ e Zero Cloro), além de Íon Balls e super ímã de 3.400 Gauss.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Squeeze%20Alcaline%20Max%20550ml." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/alcaline-hand.jpg" alt="Alcaline Hand 500ml" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">500ml • Mineralizador</span>
+              <h3>Alcaline Hand</h3>
+              <p>Bastão portátil com 5 esferas Íon Balls, super ímã 3.400 Gauss e refis intercambiáveis Alcaline pH+ e Zero Cloro.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Alcaline%20Hand%20500ml." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/alcaline-shower-double.jpg" alt="Alcaline Shower Double Filter" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Lançamento 2026</span>
+              <h3>Alcaline Shower Double Filter®</h3>
+              <p>Dupla filtragem em 4 etapas (KNS, KDF 55, Carvão Ativado e Vitamina C). Reduz até 99% do cloro e metais pesados no banho.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Alcaline%20Shower%20Double%20Filter." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/alcaline-shower-filter.jpg" alt="Alcaline Shower Filter" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Chuveiros & Lavatórios</span>
+              <h3>Alcaline Shower Filter®</h3>
+              <p>Filtragem com KNS, KDF 55, Carvão Ativado e Vitamina C para pele e cabelos mais saudáveis. Disponível em Preto, Prata e Branco.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Alcaline%20Shower%20Filter." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/alcaline-power-agro.jpg" alt="Alcaline Power Agronegócio" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">500L a 2.500L</span>
+              <h3>Alcaline Power Agronegócio</h3>
+              <p>Mineralizador para reservatórios, hidroponia, granjas e tanques de rebanhos. 20 Íon Balls, FIR Power Bioceramic e ímãs 3.400 Gauss.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Alcaline%20Power%20Agronegócio." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/kit-bem-estar-premium.jpg" alt="Kit Bem-Estar Premium" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Combo Completo</span>
+              <h3>Kit Bem-Estar Premium</h3>
+              <p>Acompanha 1 Jarra Alcaline Max, 1 Sleep Mask, 1 Bracelete FIR Íon, 1 Palmilha Insole e catálogo oficial 2026.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20consultar%20condições%20do%20Kit%20Bem-Estar%20Premium." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/kit-bem-estar.jpg" alt="Kit Bem-Estar" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Combo Portátil</span>
+              <h3>Kit Bem-Estar</h3>
+              <p>Conjunto prático com Squeeze Alcaline Max, Bracelete FIR Íon e Palmilha Insole para energia e hidratação na rotina diária.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Kit%20Bem-Estar." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/base-alcaline-max.jpg" alt="Refis e Peças Originais" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Reposição Original</span>
+              <h3>Refis Alcaline Max & Acessórios</h3>
+              <p>Reposição oficial de refis de 5 camadas para Jarra e Purificadores, refis da Squeeze/Hand, Shower Filter e mineralizadores.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Preciso%20de%20refil%20de%20reposição%20da%20linha%20Alcaline." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Braceletes, Medalhão e Bands -->
+      <div class="cat-header">
+        <h3>⌚ Braceletes, Medalhão MFP & Bands FIR</h3>
+        <span>Tecnologias FIR Power®, Magnetos e Íon Balls®</span>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-fir-ion.jpg" alt="Bracelete FIR Íon" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Triple Energy</span>
+              <h3>Bracelete FIR Íon (incl. Coleção 2026)</h3>
+              <p>2 pastilhas FIR Power®, 2 super ímãs de 1.100 Gauss e 2 esferas Íon Balls. Fecho em aço cirúrgico nos tamanhos P/M, G/GG e XG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20ver%20cores%20e%20tamanhos%20do%20Bracelete%20FIR%20Íon." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-double-fir.jpg" alt="Bracelete Double FIR Power" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Dupla Tecnologia</span>
+              <h3>Bracelete Double FIR Power</h3>
+              <p>Cor preta com 2 pastilhas FIR Power® e 2 magnetos especiais de 1.100 Gauss cada. Fecho fivela ajustável em aço cirúrgico.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Bracelete%20Double%20FIR%20Power." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-fir-style.jpg" alt="Bracelete FIR Style" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">4 Cores</span>
+              <h3>Bracelete FIR Style</h3>
+              <p>2 FIR Power® + 2 magnetos de 550 Gauss em material texturizado leve. Disponível em Preto, Cinza, Azul e Vermelho.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Bracelete%20FIR%20Style." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-kids.jpg" alt="Bracelete FIR Kids" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Infantil & Juvenil</span>
+              <h3>Bracelete FIR Kids (Boy & Girl)</h3>
+              <p>2 FIR Power, 2 Íon Balls e 2 magnetos de 1.100 Gauss. Tamanho P/M (16 a 20 cm) nas cores Preto/Rosa e Preto/Vermelho.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Bracelete%20FIR%20Kids." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-young.jpg" alt="Bracelete Young Couro" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Couro Legítimo</span>
+              <h3>Bracelete Young (Pulseira de Couro)</h3>
+              <p>Couro legítimo trançado unissex com 1 FIR Power exclusivo e 2 magnetos tubulares de 600 Gauss. Tamanhos P ao XG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Bracelete%20Young%20de%20couro." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-styles-metais.jpg" alt="Bracelete FIR Styles Metais" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Banho PVD Preto</span>
+              <h3>Bracelete FIR Styles Metais</h3>
+              <p>Design sofisticado em metal livre de níquel com banho PVD preto e 2 pastilhas FIR Power®. Tamanho único.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Bracelete%20FIR%20Styles%20Metais." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/medalhao-mfp.jpg" alt="Medalhão MFP" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Lançamento 2026</span>
+              <h3>Medalhão MFP</h3>
+              <p>6 pastilhas MFP® ao redor de 1 elemento central FIR Power®, com cordão ajustável para atuação no ponto VC17.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Medalhão%20MFP." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/band-fir-ion.jpg" alt="Band FIR Power e Band FIR Íon" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Aplicação Local</span>
+              <h3>Band FIR Power & Band FIR Íon</h3>
+              <p>Estojo com pastilhas FIR Power, magnetos de 500 Gauss, esferas Íon Balls e 30 adesivos antialérgicos para aplicação em pontos específicos.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Band%20FIR%20Power%20/%20Band%20FIR%20Íon." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Palmilhas, Chinelos, Vestuário, Esporte & Cuidados -->
+      <div class="cat-header">
+        <h3>👟 Palmilhas, Chinelos, Linha Sport & Bem-Estar</h3>
+        <span>Tecnologia FIR Power® para o dia inteiro</span>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/palmilha-insole.jpg" alt="Palmilha Insole FIR Power" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">48 FIR + 36 Magnetos</span>
+              <h3>Palmilha Insole FIR Power</h3>
+              <p>48 pastilhas FIR Power® e 36 magnetos de 500 Gauss (o par), com essência de eucalipto e proteção antimicrobiana. Recortável (31 ao 44).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20numerações%20da%20Palmilha%20Insole." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/palmilha-biohacking.jpg" alt="Palmilha Insole Biohacking" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Lançamento 2026</span>
+              <h3>Palmilha Insole Biohacking</h3>
+              <p>10 FIR Power + 36 magnetos (o par) com design anatômico multipontos nos tamanhos P (34–38), M (39–42) e G (43–46).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Palmilha%20Insole%20Biohacking." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/palmilha-ng.jpg" alt="Palmilha Magnética NG" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Micromassagem</span>
+              <h3>Palmilha Magnética NG</h3>
+              <p>4 pastilhas FIR NG + 14 magnetos de 500 Gauss (o par) com relevos massageadores, essência de eucalipto e antimicrobiano (33 ao 44).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20a%20Palmilha%20Magnética%20NG." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/chinelo-masculino.jpg" alt="Chinelo Slippers FIR Masculino e Feminino" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Masc. e Fem.</span>
+              <h3>Chinelo Slippers FIR</h3>
+              <p>Material em PVC microexpandido com 6 FIR Power® e 14 magnetos de 500 Gauss (par). Feminino (33/34 a 39/40) e Masculino (37 a 44).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20consultar%20numerações%20do%20Chinelo%20Slippers%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/super-mask.jpg" alt="Sleep Mask e Super Mask FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Descanso & Viagens</span>
+              <h3>Sleep Mask & Super Mask FIR</h3>
+              <p>Bloqueio de luz com espuma revestida em algodão, 2 FIR Power® e super ímã 1.800 Gauss (Super Mask inclui ainda 4 Íon Balls).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Sleep%20Mask%20e%20a%20Super%20Mask%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/calcinha-fir.jpg" alt="Linha Íntima Íons de Prata e FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Íons de Prata</span>
+              <h3>Linha Íntima Comfort FIR</h3>
+              <p>Calcinha (Tanga e Fio) com 4 FIR Power® + 7 magnetos 500 Gauss, e Cueca Boxer (kit 2 un.) com 3 FIR Power® + 6 magnetos 500 Gauss.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20a%20Linha%20Íntima%20Comfort%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/legging-sport-fir.jpg" alt="Legging Sport FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">UV 50+ • Powder FIR</span>
+              <h3>Legging, Corsário & Bermuda Sport FIR</h3>
+              <p>Poliamida com elastano impregnada com nanopartículas Powder FIR Power® e proteção UV 50+. Tamanhos PP ao GG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20tamanhos%20da%20linha%20Legging%20/%20Sport%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/cinta-strap-fir.jpg" alt="Cinta Abdominal Strap FIR Íon" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">4 FIR + 14 Ímãs</span>
+              <h3>Cinta Abdominal Strap FIR Íon</h3>
+              <p>Neoprene de alta estabilidade com 4 FIR Power®, 14 super ímãs de 1.800 Gauss e 3 Íon Balls. Tamanhos P ao XG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Cinta%20Abdominal%20Strap%20FIR%20Íon." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/joelheira-knee-brace.jpg" alt="Joelheiras Knee Brace e Knee Pad" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Suporte Articular</span>
+              <h3>Joelheiras Knee Brace & Knee Pad</h3>
+              <p>Neoprene anatômico com 4 FIR Power® e super ímã de 1.800 Gauss (versão Knee Brace ajustável com velcro e Knee Pad P ao GG).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20as%20Joelheiras%20Knee%20Brace%20e%20Knee%20Pad." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/munhequeira-elastica.jpg" alt="Munhequeiras Wrist Band e Faixa Multiuso" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Movement FIR</span>
+              <h3>Wrist Band & Faixa Multiuso Track</h3>
+              <p>Munhequeiras ajustável/elástica (FIR Power + super ímãs 1.800 Gauss) e Faixa Multiuso (5 FIR + 5 ímãs 1.800 Gauss).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20Wrist%20Band%20e%20Faixa%20Multiuso." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/linha-capilar-fir.jpg" alt="Linha Capilar Shampoo Condicionador e Tônico FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Powder FIR Power®</span>
+              <h3>Linha Capilar Refresh & Revive FIR</h3>
+              <p>Shampoo Mentolado Refresh (250ml), Tônico Capilar Refresh (120ml), Shampoo Revive (250ml) e Condicionador Revive (250ml).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20Linha%20Capilar%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/magboy.jpg" alt="Massageador Magboy e Coleira Pet FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag">Bem-Estar & Pet</span>
+              <h3>Massageador Magboy & Coleira Pet FIR</h3>
+              <p>Magboy com 2 super ímãs de 1.100 Gauss para massagem cervical/lombar, e Coleira Pet FIR (P ao GG) com pingente.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Magboy%20e%20a%20Coleira%20Pet%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINHA NIPPONFLEX -->
+  <section id="nipponflex" style="background: #eef6fc;">
+    <div class="container">
+      <h2 class="section-title">Linha Completa Nipponflex 2026</h2>
+      <p class="section-subtitle">Sistemas Científicos de Dormir com FIR Power® (Bioceramic® e NG®), MFP®, Íon Balls®, Densidade Progressiva G-Z®, Rabatan® e sistemas de vibromassagem Relax System® / BioPower®.</p>
+
+      <div class="cat-header">
+        <h3>🛏️ Sistemas Científicos de Dormir (Colchões & Colchonetes)</h3>
+        <span>Todas as medidas padrão (78x188 até 193x203 cm) sob consulta</span>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-american-fir.jpg" alt="American FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">34 cm • Garantia 15 Anos</span>
+              <h3>American FIR</h3>
+              <p>Densidade Progressiva Avançada G-Z®, Pillow Top, Íon Balls®, MFP®, FIR Bioceramic/NG e BioPower® (Relax System opcional).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Gostaria%20de%20orçamento%20e%20medidas%20do%20colchão%20American%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-american-auto.jpg" alt="American FIR Automassagem" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">34 cm • Garantia 15 Anos</span>
+              <h3>American FIR Automassagem</h3>
+              <p>Versão de 34 cm com estrutura G-Z®, Rabatan® vulcanizado para automassagem contínua, Íon Balls®, MFP® e Íons de Prata.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20American%20FIR%20Automassagem." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-evolution-bio.jpg" alt="Evolution FIR G-z Bio" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">32 cm • Garantia 15 Anos</span>
+              <h3>Evolution FIR G-z - Bio</h3>
+              <p>32 cm de altura com Densidade Progressiva G-Z®, Pillow EuroTop, Íon Balls®, MFP®, Íons de Prata e sistema BioPower® com app.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Evolution%20FIR%20G-z%20Bio." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-evolution-relax.jpg" alt="Evolution FIR G-z Relax" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">29 cm • Garantia 15 Anos</span>
+              <h3>Evolution FIR G-z - Relax</h3>
+              <p>29 cm com Densidade Progressiva G-Z®, Pillow EuroTop, Íon Balls®, MFP® e vibromassagem Relax System® controlada por controle ou app.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Evolution%20FIR%20G-z%20Relax." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-evolution-auto.jpg" alt="Evolution FIR Automassagem" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">27 cm • Garantia 15 Anos</span>
+              <h3>Evolution FIR Automassagem</h3>
+              <p>27 cm com perfilado Hi Tech Rabatan®, Densidade Progressiva, Sistema Isotérmico EPS 2000®, Íon Balls® e pastilhas MFP®.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Evolution%20FIR%20Automassagem." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-quantum-gz.jpg" alt="Quantum FIR G-z" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">28 cm • Garantia 15 Anos</span>
+              <h3>Quantum FIR G-z</h3>
+              <p>28 cm com Densidade Progressiva G-Z®, Pillow EuroTop, MFP®, Íons de Prata e sistema BioPower® de série (Relax System opcional).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20orçamento%20do%20colchão%20Quantum%20FIR%20G-z." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-sleep-fir.jpg" alt="Sleep FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">21 cm • Garantia 15 Anos</span>
+              <h3>Sleep FIR</h3>
+              <p>21 cm de altura com Densidade Progressiva, Rabatan®, EPS 2000®, MFP® e Relax System® de série (BioPower® opcional).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20colchão%20Sleep%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchao-star-prime.jpg" alt="Star Prime Automassagem FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">22 cm • Garantia 8 Anos</span>
+              <h3>Star Prime Automassagem FIR</h3>
+              <p>22 cm com INMETRO compulsório, Rabatan®, Densidade Progressiva, Íon Balls®, MFP®, FIR Bioceramic® e FIR NG®.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Star%20Prime%20Automassagem%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchonete-quantum.jpg" alt="Quantum FIR Colchonete" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Colchonete • 2 Anos</span>
+              <h3>Quantum FIR Colchonete</h3>
+              <p>Para usar sobre seu colchão atual. Conta com Rabatan®, FIR Bioceramic/NG, MFP®, magnetos e BioPower® (Relax System opcional).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Quantum%20FIR%20Colchonete." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/colchonete-quality.jpg" alt="Quality FIR Colchonete" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Colchonete • 2 Anos</span>
+              <h3>Quality FIR Colchonete</h3>
+              <p>Colchonete com INMETRO compulsório, perfilado Rabatan®, FIR Power NG/Bioceramic, MFP®, magnetos e tecido com Íons de Prata.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Quality%20FIR%20Colchonete." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cat-header">
+        <h3>🌙 Travesseiros Tecnológicos, Edredom & Assento Automotivo</h3>
+        <span>Garantia de 1 ano nos travesseiros e assentos</span>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/travesseiro-sleep-cool.jpg" alt="Travesseiro Sleep Cool FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Altura Ajustável 6–19 cm</span>
+              <h3>Travesseiro Sleep Cool FIR</h3>
+              <p>Dupla face (Rabatan® + viscoelástico) com sistema Cool Comfort Flow, 18 FIR Bioceramic, 18 FIR NG, 18 MFP, 18 magnetos e 16 Íon Balls.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20do%20Travesseiro%20Sleep%20Cool%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/travesseiro-ceramica-fir.jpg" alt="Travesseiro Cerâmica FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Alturas 9 / 12 / 15 cm</span>
+              <h3>Travesseiro Cerâmica FIR</h3>
+              <p>Placas de porcelana isotérmica para maior conforto térmico, com 16 Íon Balls, 26 magnetos, 6 MFP, 6 FIR Bioceramic e 22 FIR NG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Travesseiro%20Cerâmica%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/travesseiro-eco-pillow.jpg" alt="Travesseiro Eco Pillow FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">13 cm • Viscoelástico</span>
+              <h3>Travesseiro Eco Pillow FIR®</h3>
+              <p>Estrutura injetada viscoelástica com 16 Íon Balls, 26 magnetos, 6 MFP, 6 FIR Bioceramic e 22 FIR NG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20informações%20sobre%20o%20Travesseiro%20Eco%20Pillow%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/travesseiro-viscoflex.jpg" alt="Travesseiro Viscoflex FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">14 cm • Viscoelástico</span>
+              <h3>Travesseiro Viscoflex FIR®</h3>
+              <p>Bloco único moldado em viscoelástico com 16 Íon Balls, 10 magnetos, 6 MFP, 6 FIR Bioceramic e 16 FIR NG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Travesseiro%20Viscoflex%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/travesseiro-soft-fir.jpg" alt="Travesseiro SOFT FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">11 cm • Super Macio</span>
+              <h3>Travesseiro SOFT FIR®</h3>
+              <p>Superfície perfilada de toque macio com 16 Íon Balls, 26 magnetos, 6 MFP, 4 FIR Bioceramic e 24 FIR NG.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Travesseiro%20SOFT%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/edredom-blanket-fir.jpg" alt="Edredom Blanket FIR" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Solteiro, Casal & Queen</span>
+              <h3>Edredom Blanket FIR</h3>
+              <p>Fibra impregnada com FIR Power® e revestimento 180 fios (50% algodão / 50% poliéster). Medidas 160x240, 220x240 e 240x260 cm.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20consultar%20tamanhos%20e%20valores%20do%20Edredom%20Blanket%20FIR." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/assento-nipponcar.jpg" alt="Assento Automotivo NipponCar" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Automotivo • 1 Ano</span>
+              <h3>Assento NipponCar</h3>
+              <p>Rabatan® com pastilhas FIR Power NG, Bioceramic®, MFP® e magnetos. Disponível em Preto (couro sintético) ou Cinza Claro (tecido ventilável).</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Assento%20NipponCar." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap"><img src="img/bracelete-styles-metais.jpg" alt="Bracelete FIR Styles Semijoia" loading="lazy"></div>
+          <div class="card-body">
+            <div>
+              <span class="card-tag gold">Semijoia FIR</span>
+              <h3>Bracelete FIR Styles (Semijoia)</h3>
+              <p>Acabamento refinado de semijoia aliado às pastilhas FIR Power® para elegância e bem-estar em qualquer ocasião.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Bracelete%20FIR%20Styles%20Semijoia." target="_blank">Consultar no WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificações -->
+  <section id="certificacoes">
+    <div class="container">
+      <h2 class="section-title">Certificações & Reconhecimento</h2>
+      <p class="section-subtitle">Qualidade auditada e segurança comprovada pelos principais órgãos reguladores e institutos.</p>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <strong>ISO 9001 & ISO 14001</strong>
+          <p>Sistemas de Gestão da Qualidade e Gestão Ambiental certificados pelo Bureau Veritas.</p>
+        </div>
+        <div class="cert-card">
+          <strong>INMETRO & Bureau Veritas</strong>
+          <p>Purificadores Classe A, colchões certificados e vibromassageadores com certificação internacional de segurança elétrica.</p>
+        </div>
+        <div class="cert-card">
+          <strong>Autorização ANVISA</strong>
+          <p>Autorização de Funcionamento (AFE 163HMW7L41W) para produtos correlatos de bem-estar.</p>
+        </div>
+        <div class="cert-card">
+          <strong>Selo RA1000 Reclame AQUI</strong>
+          <p>Reconhecimento máximo de excelência em atendimento e suporte pós-venda ao consumidor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="duvidas" style="background: #f1f5f9;">
+    <div class="container">
+      <h2 class="section-title">Perguntas Frequentes</h2>
+      <div class="faq-list" style="margin-top: 28px;">
+        <div class="faq-item">
+          <h4>A Jarra Alcaline Max precisa de tomada ou encanamento?</h4>
+          <p>Não. Ela funciona por gravidade, sem energia elétrica e sem necessidade de instalação hidráulica. Basta abastecer com água e deixar na bancada ou geladeira.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Qual a durabilidade do refil da Jarra Alcaline Max?</h4>
+          <p>O refil de 5 camadas (registro INMETRO nº 000594/2024) tem capacidade de filtragem de até 1.000 litros ou 9 meses de uso, o que ocorrer primeiro.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Quais são os prazos oficiais de garantia da linha Nipponflex?</h4>
+          <p>Colchões da linha American, Evolution, Quantum e Sleep possuem 15 anos de garantia; Star Prime possui 8 anos; kits eletrônicos (Relax System/BioPower) e colchonetes possuem 2 anos; travesseiros e assentos NipponCar possuem 1 ano.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Como funciona o atendimento e a entrega em Maringá e região?</h4>
+          <p>Atendemos Maringá, Sarandi e cidades num raio de até 100 km. Pelo WhatsApp você tira dúvidas sobre qualquer item das linhas e-Energy e Nipponflex, confirma medidas, estoque, prazos e formas de pagamento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Alcalina Maringá</strong> — Consultoria independente para Maringá/PR e região.</p>
+    <p style="margin-top: 6px;">Atendimento direto via WhatsApp: (44) 98823-0301</p>
+    <p class="disclaimer">
+      Advertência de uso: produtos contendo magnetos (ímãs e MFP®), vibromassageadores e sistema BioPower® são proibidos para portadores de marca-passo, neuroestimuladores, desfibriladores, bombas de insulina, implantes cocleares ou outros implantes eletrônicos. Produtos com vibromassagem não são recomendados para gestantes, recém-nascidos ou pessoas em recuperação cirúrgica. Os produtos não possuem finalidade médica, clínica ou terapêutica. Página de consultoria independente; todos os produtos comercializados são originais das linhas Nipponflex e e-Energy.
+    </p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5544988230301?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Alcalina%20Maring%C3%A1%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank">
+    💬 <span>Falar no WhatsApp</span>
+  </a>
+
+</body>
+</html>
